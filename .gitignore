@@ -205,3 +205,17 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+#Sensitive stuff
+/config/*
+/docs/*
+/input_data/order_data
+/input_data/order_lines_data
+/input_data/read_data
+/input_data/repl_data
+/input_data/returns_data
+/program_data/persistent_data/*
+/program_data/read_data/*
+/tests/test_data/*
+/tests/test_data.json
+/tests/test_results/*
